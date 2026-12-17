@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Neeraj Gupta!<br><br>🎓 BCA Graduate (2026)<br><br>💻 Aspiring Java Full Stack Developer<br><br>- Skilled in Core Java, Spring Boot, SQL, HTML, CSS, and JavaScript.<br>- Interested in Backend Development and REST API Development.<br>- Working on real-world projects using Java and Spring Boot.<br>- Passionate about learning new technologies and solving problems.<br>- Always eager to improve my development skills and grow as a software developer.<br><br>🚀 Currently looking for opportunities as a Java Developer / Java Full Stack Developer.
+👋 Hi, I'm Neeraj Gupta!<br><br>🎓 BCA Graduate (2026)<br><br>💻 Aspiring Java Full Stack Developer<br><br>- Skilled in Core Java, Spring Boot, SQL, HTML, CSS, and JavaScript.<br>- Interested in Fullstack Development and REST API Development.<br>- Working on real-world projects using Java and Spring Boot.<br>- Passionate about learning new technologies and solving problems.<br>- Always eager to improve my development skills and grow as a software developer.<br><br>🚀 Currently looking for opportunities as a Java Developer / Java Full Stack Developer.
 
 
 ## 🌐 Socials:
